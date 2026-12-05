@@ -3,7 +3,6 @@
 A documentation search from Supabase's
 [Next.js OpenAI Doc Search Starter](https://github.com/supabase-community/nextjs-openai-doc-search)
 (Apache-2.0, see `LICENSE`), running on Cloudflare Workers + Static Assets.
-Vercel lists it at https://vercel.com/templates/next.js/nextjs-openai-doc-search-starter.
 
 - The page (`/`, `pages/index.tsx`): upstream's, a ⌘K search dialog
   (`components/SearchDialog.tsx`) that streams an answer to a question about

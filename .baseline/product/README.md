@@ -272,5 +272,4 @@ domain when you have one.
 
 The app is Supabase's
 [Next.js OpenAI Doc Search Starter](https://github.com/supabase-community/nextjs-openai-doc-search)
-(Apache-2.0 — `apps/web/LICENSE`), which Vercel lists at
-https://vercel.com/templates/next.js/nextjs-openai-doc-search-starter.
+(Apache-2.0 — `apps/web/LICENSE`).
